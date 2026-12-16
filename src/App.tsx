@@ -457,15 +457,15 @@ function App() {
                 </div>
                 <div className="experience__body">
                   <div className="experience__header">
-                    <h3 className="experience__title">Meta x MLH</h3>
+                    <h3 className="experience__title">Meta</h3>
                     <span className="experience__dates">Jun 2026 – Aug 2026</span>
                   </div>
                   <p className="experience__role">Production Engineering Fellow · Remote</p>
                   <ul className="experience__bullets">
-                    <li>Completed 12-weeks of structured curriculum-based learning covering core Production Engineering topics, supplemented with events / workshops hosted by industry experts.</li>
-                    <li>Created an open-source personal portfolio website template using Python, Flask, Jinja, MySQL, Nginx, and unittest.</li>
-                    <li>Automated testing and deployment workflows using CI/CD.</li>
-                    <li>Set up system and container monitoring, alerting, and visualization using Prometheus and Grafana.</li>
+                    <li>Selected for the MLH Production Engineering Fellowship with a 1.5% acceptance rate.</li>
+                    <li>Deployed containerized web infrastructure using Python, Flask, MySQL, and Nginx.</li>
+                    <li>Engineered CI/CD pipelines to automate testing, builds, and deployments.</li>
+                    <li>Implemented system monitoring, observability, and alerting using Prometheus and Grafana.</li>
                   </ul>
                   <a href="https://fellowship.mlh.com/programs/production-engineering-sre" target="_blank" rel="noopener noreferrer" className="experience__project-btn">
                     <svg className="experience__project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
