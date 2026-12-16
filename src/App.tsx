@@ -529,8 +529,8 @@ function App() {
                     <h3 className="experience__title">Concordia University</h3>
                     <span className="experience__dates">Aug 2025 – May 2029</span>
                   </div>
-                  <p className="experience__role">Bachelor's in Software Engineering</p>
-                  <a href="https://www.concordia.ca/academics/undergraduate/software-engineering.html" target="_blank" rel="noopener noreferrer" className="experience__project-btn">
+                  <p className="experience__role">Bachelor's in Computer Science</p>
+                  <a href="https://www.concordia.ca/academics/undergraduate/computer-science.html" target="_blank" rel="noopener noreferrer" className="experience__project-btn">
                     <svg className="experience__project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                     Website
                   </a>
