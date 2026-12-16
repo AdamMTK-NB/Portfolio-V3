@@ -416,7 +416,7 @@ function App() {
                 <div className="experience__body">
                   <div className="experience__header">
                     <h3 className="experience__title">League of Innovators</h3>
-                    <span className="experience__dates">Sep 2026 – Present</span>
+                    <span className="experience__dates">Sep 2026 – Dec 2026</span>
                   </div>
                   <p className="experience__role">Labs 17 Founder · Canada</p>
                   <ul className="experience__bullets">
@@ -437,7 +437,7 @@ function App() {
                 <div className="experience__body">
                   <div className="experience__header">
                     <h3 className="experience__title">Base44</h3>
-                    <span className="experience__dates">Sep 2026 – Present</span>
+                    <span className="experience__dates">Sep 2026 – Dec 2026</span>
                   </div>
                   <p className="experience__role">Campus Impact Leader · Montreal, QC</p>
                   <ul className="experience__bullets">
